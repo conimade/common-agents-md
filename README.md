@@ -20,3 +20,9 @@ https://raw.githubusercontent.com/conimade/conipainter/refs/heads/master/AGENTS.
 给我 markdown 文件格式，我要下载
 
 ```
+
+
+## Useful link
+
+* DeepSeek https://chat.deepseek.com
+* QWen https://chat.qwen.ai
