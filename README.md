@@ -10,6 +10,8 @@ copy to your new project, and modify any section surround with `[]`, then it wil
 
 You can ask AI , like DeepSeek to process for you 
 
+### For old project or exists project
+
 ```markdown
 
 https://github.com/conimade/common-agents-md/blob/main/AGENTS.md     
@@ -21,6 +23,17 @@ https://raw.githubusercontent.com/conimade/conipainter/refs/heads/master/AGENTS.
 
 ```
 
+
+### For fresh project or new project
+
+```markdown
+
+https://github.com/conimade/common-agents-md/blob/main/AGENTS.md     
+以上面这个模板来生成下面这个项目的 agents.MD     
+https://github.com/conimade/coniWinMarkdownPreviewer
+
+给我 markdown 文件格式，我要下载
+```
 
 ## Useful link
 
