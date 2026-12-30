@@ -8,7 +8,7 @@
 - Prefer OpenCode built-in tools (`read`, `edit`, `write`, `glob`, `grep`) for file reading and searching instead of shell commands.
 - When shell commands are needed, use native PowerShell cmdlets (`Get-Content`, `Select-String`, `Get-ChildItem`, `Remove-Item -Recurse -Force`, `$env:VAR=...`).
 - all python code/script/file should using `uv` to run, if `uv` not install, install `uv` first
-
+- Download  use proxy http://127.0.0.1:7897 and using aria2c
 
 ## PowerShell Environment Rules (`pwsh` 7+ vs. `powershell` 5.1)
 
